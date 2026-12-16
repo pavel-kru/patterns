@@ -51,6 +51,7 @@ reviewed or reasoned, not yet proven.
 | `frontend/mocks-out-of-production.md` | proven | Keeping a browser mock server out of production builds, a build plugin that fails if it leaks, smoke-testing the real bundle on mocks |
 | `frontend/typed-api-contract.md` | proven | Typing MSW mocks and axios calls from a generated OpenAPI contract: the shape, and six places a wrong body, field or route still gets through |
 | `frontend/form-labels.md` | proven | What Chrome's form label and id/name issues really mean, an audit that reproduces its counts, group captions, default ids, CSS-in-JS dropping `htmlFor` |
+| `frontend/route-map.md` | candidate | One route map for links, `navigate` and the router: per-area builders in `shared/config`, encoding path segments, keeping router patterns out of the builder, `startsWith` area checks, drift tests |
 
 ## Setup on a machine
 
